@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《失落遗迹》隐私政策</title>
+<meta name="description" content="《失落遗迹 / LOST RUINS》隐私政策：我们如何收集、使用、保存与删除你的信息。">
+<style>
+  :root{
+    --ink:#1b2130; --sub:#5b6376; --line:#e3e7ef; --bg:#f7f8fb; --card:#fff;
+    --gold:#a8752a; --accent:#0e7c74;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.85 -apple-system,BlinkMacSystemFont,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+       -webkit-text-size-adjust:100%}
+  .wrap{max-width:780px;margin:0 auto;padding:28px 20px 72px}
+  header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:8px}
+  h1{font-size:25px;line-height:1.35;margin:0 0 8px;letter-spacing:.3px}
+  .meta{color:var(--sub);font-size:13.5px}
+  .owner{margin-top:14px;background:var(--card);border:1px solid var(--line);
+         border-radius:10px;padding:12px 14px;font-size:14px;color:var(--sub)}
+  .owner b{color:var(--ink)}
+  h2{font-size:17.5px;margin:34px 0 10px;padding-left:11px;border-left:3px solid var(--gold)}
+  p{margin:10px 0}
+  ol,ul{margin:10px 0;padding-left:22px}
+  li{margin:7px 0}
+  strong{color:#0b1220}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(14,124,116,.3)}
+  a:hover{border-bottom-color:var(--accent)}
+  .note{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;background:var(--card)}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  th{background:#f1f4f9;font-weight:600}
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+         color:var(--sub);font-size:13.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  code{background:#eef1f6;border-radius:4px;padding:1px 5px;font-size:13.5px}
+  @media (max-width:480px){
+    .wrap{padding:20px 15px 56px}
+    h1{font-size:21px}
+    h2{font-size:16px;margin-top:28px}
+    table{font-size:13px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>《失落遗迹》隐私政策</h1>
+    <div class="meta">版本 4 · 生效日期 2026 年 12 月 5 日 · 适用于《失落遗迹 / LOST RUINS》Android 与 Windows 版本</div>
+    <div class="owner">
+      <b>运营者</b>：emo蛙工作室（个人开发者）　<b>联系邮箱</b>：<a href="mailto:wycwssxx&#64;gmail.com">wycwssxx&#64;gmail.com</a>
+    </div>
+  </header>
+
+  <p>感谢你游玩《失落遗迹》。本政策说明我们在你使用本游戏时会处理哪些信息、为什么处理、保存在哪里，以及你可以如何删除它们。我们只处理运行游戏所必需的最少信息。</p>
+
+  <p><strong>版本 4 的变更</strong>：本游戏接入了 TapTap 登录，用于在实名认证时复用你在 TapTap 账号下已经完成的实名信息（已实名的玩家不必再填一次身份证）。为此会处理你的 TapTap 账号标识（openId）与昵称。同时修订了「一、我们收集什么」与「五、第三方组件」的相应内容。</p>
+
+  <p><strong>版本 3 的变更</strong>：本游戏接入了 TapADN（Dirichlet）聚合广告 SDK，用于激励视频广告。我们同时关闭了该 SDK 中与广告投放非必需的采集开关（详见「一、我们收集什么」第 5 条），并修订了「二、需要的权限」「四、未成年人保护」「五、第三方组件」的相应内容。</p>
+
+  <h2>一、我们收集什么</h2>
+  <ol>
+    <li>
+      <strong>实名认证与防沉迷</strong>：正式版通过 TapTap 的 TapSDK（合规认证服务）完成实名与防沉迷校验。为此 TapSDK 会收集系统版本、设备型号、设备 CPU 信息、设备内存信息、网络类型和 Android ID，用于兼容性排查与实名校验；实名信息由 TapTap 实名库比对，<strong>本游戏不接收、不保存你的姓名和身份证号</strong>。用于识别「同一个玩家」的标识优先采用 TapTap 账号的 openId（见下条），未登录 TapTap 时由本机随机生成、不含设备信息。
+    </li>
+    <li>
+      <strong>TapTap 账号信息</strong>：游戏启动时会尝试读取你设备上已登录的 TapTap 账号，仅在你同意授权后取得 <strong>openId（账号标识）与昵称</strong>。用途只有两个：一是作为上述实名 / 防沉迷的玩家标识，让你在 TapTap 账号下已完成的实名信息可以直接复用、换设备或重装后不必重填；二是在联机大厅里显示你的昵称。我们<strong>不申请</strong>邮箱、好友关系、手机号，也不读取你的 TapTap 密码或其它账号数据。这些信息默认只保存在设备本地。<strong>唯一会发到我们服务器的情形</strong>：登录成功后，客户端会把本次 TapTap 登录的<strong>临时凭证</strong>发给我们自己的校验接口（baolongzhanshi.online），用来向 TapTap 确认这个 openId 确实属于你，防止有人篡改本地存档冒充他人身份。校验接口<strong>只保留 openId、昵称与校验时间，不保留凭证本身</strong>，凭证也只在本次请求中使用，用完即弃。
+    </li>
+    <li>
+      <strong>游戏存档</strong>：关卡进度、设置、金币、碎片等，保存在设备本地。
+    </li>
+    <li>
+      <strong>局域网联机</strong>：联机时会把你的昵称、角色、位置和游戏状态发送给同一局域网内的其他玩家。这些数据不经过我们的服务器，也不会发送到互联网。
+    </li>
+    <li>
+      我们<strong>不收集</strong>通讯录、相册、麦克风、摄像头信息。
+    </li>
+    <li>
+      <strong>广告</strong>：本游戏接入 TapADN（Dirichlet）聚合广告 SDK 提供激励视频广告。只有你主动点击「看广告」时才会请求并播放，不看广告不影响任何正常玩法。为完成广告请求、展示、计费与反作弊，广告 SDK 会收集下列信息：
+      <table>
+        <tr><th>信息类型</th><th>具体内容</th><th>用途</th></tr>
+        <tr><td>设备标识符</td><td>OAID、Android ID</td><td>广告归因、频次控制、反作弊</td></tr>
+        <tr><td>设备与系统信息</td><td>机型、系统版本、屏幕尺寸、语言</td><td>广告素材适配</td></tr>
+        <tr><td>网络信息</td><td>网络类型、网络状态</td><td>广告请求与填充</td></tr>
+        <tr><td>广告交互记录</td><td>展示、点击、完成激励的记录</td><td>计费与结算</td></tr>
+      </table>
+      我们已在 SDK 中<strong>关闭</strong>下列采集开关，广告 SDK 不会采集你的位置、电话状态与设备序列号（IMEI / Serial）、WiFi 状态与 MAC / BSSID / SSID、传感器数据（摇一摇）、外部存储写入，也不会读取你的已安装应用列表。
+    </li>
+  </ol>
+
+  <h2>二、需要的权限</h2>
+  <ul>
+    <li><strong>网络</strong>：用于同一 WiFi 下的局域网联机、TapSDK 的实名 / 防沉迷校验，以及广告请求。</li>
+    <li><strong>网络状态</strong>：用于判断当前网络是否可用。</li>
+    <li><strong>存储</strong>：保存游戏存档和合规记录。</li>
+  </ul>
+  <p>广告 SDK 自身声明了「请求安装应用」与「查询已安装应用」两项权限，用于下载类广告跳转应用商店；我们已关闭 SDK 的应用列表采集开关，SDK 不会读取你的已安装应用列表。本游戏不申请定位、电话状态、通讯录、相机、麦克风权限。</p>
+
+  <h2>三、保存与删除</h2>
+  <p>游戏存档与合规记录保存在本机；卸载游戏或在系统设置中清除应用数据即可删除。实名与防沉迷数据由 TapTap 按其隐私政策处理，详见 <a href="https://www.taptap.cn/privacy" target="_blank" rel="noopener">TapTap 隐私政策</a>。广告相关数据由广告服务商按其隐私政策处理，我们不在本地保存广告数据。</p>
+  <p>如需我们协助删除或查询与你相关的信息，可发送邮件至 <a href="mailto:wycwssxx&#64;gmail.com">wycwssxx&#64;gmail.com</a>，我们会在 15 个工作日内答复。</p>
+
+  <h2>四、未成年人保护</h2>
+  <p>未满 18 周岁的玩家仅可在周五、周六、周日及法定节假日的 20:00–21:00 游玩，每日累计不超过 1 小时，由 TapSDK 的防沉迷服务统一判定。未完成实名认证不能进入游戏。</p>
+  <p>本游戏无内购、无付费内容，广告是唯一的变现方式；我们不会把未成年人的个人信息用于广告定向，也不会向其展示需要付费的内容。</p>
+
+  <h2>五、第三方组件</h2>
+  <ul>
+    <li><strong>TapTap TapSDK 登录</strong>（易玩（上海）网络科技有限公司）——用于 TapTap 账号授权，取得 openId 与昵称，使已实名的玩家可复用 TapTap 实名信息。其信息处理规则见 <a href="https://www.taptap.cn/privacy" target="_blank" rel="noopener">TapTap 隐私政策</a>。</li>
+    <li><strong>TapTap TapSDK 合规认证</strong>（易玩（上海）网络科技有限公司）——用于实名与防沉迷，其信息处理规则见 <a href="https://www.taptap.cn/privacy" target="_blank" rel="noopener">TapTap 隐私政策</a>。</li>
+    <li><strong>TapADN / Dirichlet 聚合广告 SDK</strong>（上海艾得蒽数字科技有限公司）——用于激励视频广告的请求、展示与结算。</li>
+    <li><strong>穿山甲广告 SDK</strong>（北京巨量引擎网络技术有限公司）、<strong>优量汇广告 SDK</strong>（深圳市腾讯计算机系统有限公司）——作为广告联盟参与竞价与填充，由 TapADN 聚合 SDK 调用。</li>
+    <li>Godot Engine（MIT 许可）</li>
+    <li>字体 Noto Sans SC（SIL OFL 1.1）</li>
+    <li>美术与音效来自 Kenney / KayKit（CC0）</li>
+    <li>音乐来自 OpenGameArt（CC0）</li>
+  </ul>
+  <p>除上述 TapSDK 与广告 SDK 外，其余组件不收集个人信息，均在本地运行。</p>
+
+  <h2>六、联系方式</h2>
+  <div class="note">
+    <p style="margin:0 0 6px"><strong>运营者</strong>：emo蛙工作室（个人开发者）</p>
+    <p style="margin:0 0 6px"><strong>邮箱</strong>：<a href="mailto:wycwssxx&#64;gmail.com">wycwssxx&#64;gmail.com</a></p>
+    <p style="margin:0">我们会在收到请求后 15 个工作日内答复。</p>
+  </div>
+
+  <h2>七、政策更新</h2>
+  <p>本政策可能随功能变化而更新。更新后版本号与生效日期会同步修改，并在游戏内重新提示、征得你的同意。若你不同意更新后的政策，可以停止使用本游戏并卸载。</p>
+
+  <footer>
+    <span>失落遗迹 / LOST RUINS · 版本 4</span>
+    <span>最后更新：2026-12-05</span>
+  </footer>
+
+</div>
+</body>
+</html>
